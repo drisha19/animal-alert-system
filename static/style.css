@@ -1,0 +1,12 @@
+body {
+    background-color: #101820;
+    color: #FEE715;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.video-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
